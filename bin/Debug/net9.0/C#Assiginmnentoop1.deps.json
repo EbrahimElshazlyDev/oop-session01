@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "C#Assiginmnentoop1/1.0.0": {
+        "dependencies": {
+          "C#oop.whittoplevel": "1.0.0"
+        },
+        "runtime": {
+          "C#Assiginmnentoop1.dll": {}
+        }
+      },
+      "C#oop.whittoplevel/1.0.0": {
+        "runtime": {
+          "C#oop.whittoplevel.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "C#Assiginmnentoop1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "C#oop.whittoplevel/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
